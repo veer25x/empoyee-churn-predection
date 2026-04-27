@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project specific
+uploads/
+*.db
+*.sqlite3
+.DS_Store
+.env
+
+# Model files (optional - can be regenerated)
+# model/*.pkl
+
+# Logs
+*.log
